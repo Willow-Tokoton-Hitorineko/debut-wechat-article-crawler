@@ -1,0 +1,43 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.egg-info/
+dist/
+build/
+
+# Secrets & local config
+.env
+.env.local
+*_LOCAL_ONLY_SECRETS.md
+config.yaml
+
+# IDE
+.idea/
+.vscode/
+.claude/
+
+# Logs & runtime
+*.log
+crawled_urls.txt
+progress/
+qrcodes/
+screenshots/
+
+# Data dirs (local only, gitignored)
+articles_content/
+shanghui_list/
+crawled_urls.txt
+output/
+analysis_results/
+enhanced_analysis_results/
+llm_enhanced_analysis_results/
+academic_analysis_results/
+improved_visualization_results/
+policy_change_llm_results/
+
+# OS
+Thumbs.db
+.DS_Store

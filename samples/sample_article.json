@@ -1,0 +1,9 @@
+{
+  "url": "https://mp.weixin.qq.com/s/example",
+  "title": "示例政策文章标题",
+  "content": "正文摘要或全文（公开政策类示例）……",
+  "publish_time": "2021-07-08 09:52:00",
+  "gongzhonghao": "示例公众号",
+  "crawl_time": "2025-08-09 03:15:28",
+  "dedup_applied": true
+}

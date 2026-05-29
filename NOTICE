@@ -1,0 +1,18 @@
+Third-party components
+======================
+
+This repository's crawler workflow was developed alongside evaluation of:
+
+- we-mp-rss (WeRSS)
+  https://github.com/rachelos/we-mp-rss
+  Copyright (c) 2025 RACHEL
+  Licensed under the MIT License
+
+Not vendored in this repository. Use upstream if you need RSS subscription UI.
+
+Referenced patterns in the WeChat crawling space may also relate to:
+
+- wechat-article-exporter
+  https://github.com/wechat-article/wechat-article-exporter
+
+This NOTICE file is for attribution only.
